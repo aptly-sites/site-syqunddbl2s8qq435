@@ -23,6 +23,7 @@
     "/site-overrides.css",
     "/studio-review.css",
     "/vinext-client-entry-manifest.json",
-    "/website-review-link.js"
+    "/website-review-link.js",
+    "/_profile-next/*"
   ]
 }
