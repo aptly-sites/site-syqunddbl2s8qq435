@@ -4,6 +4,8 @@
 //   { label: 'Name', description: 'What it is for', url: 'https://...' },
 const LINKS = [
   { label: 'Owner Management Agreement Document', url: 'https://form.jotform.com/252536689893073' },
+  { label: 'Interested PM', url: 'https://portal.getaptly.com/form/64vYJMDAsopwcMj9k/new/iAfYwp3jrxRjJozjn' },
+  { label: 'Kelly Active Agent Form', url: 'https://portal.getaptly.com/form/YDKD6su9LSJEsqFs2/new/iAfYwp3jrxRjJozjn' },
 ];
 
 const COOKIE = 'pt_employee';
